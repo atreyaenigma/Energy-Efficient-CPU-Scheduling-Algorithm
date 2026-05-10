@@ -1,0 +1,14 @@
+{
+  "name": "cpu-scheduler-backend",
+  "version": "1.0.0",
+  "description": "System data API for CPU Scheduler",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.0",
+    "systeminformation": "^5.23.0"
+  }
+}
